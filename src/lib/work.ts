@@ -2,7 +2,7 @@ export const works = [
   {
     companyname: "Netcompany",
     image: "workpage/netcompany.png",
-    position: "Associate Consulant",
+    position: "Associate Consultant",
     about: `I am currently working as a consultant, developing cloud-based solutions using 
               Microsoft Azure, Dynamics 365, and C#. This is an ongoing role where I support 
               clients with system development and integrations.`,
